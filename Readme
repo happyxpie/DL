@@ -1,2 +1,3 @@
 pip install numpy matplotlib 
 pip3 install torch torchvision
+pip install torchsummary
